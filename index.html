@@ -84,7 +84,7 @@
   }
   </script>
   <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Sora:wght@400;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
 
   <!-- EmailJS Integration -->
@@ -99,7 +99,7 @@
   <style>
     :root {
       --fixed-nav-height: 88px;
-      --fixed-banner-height: 24px;
+      --fixed-banner-height: 22px;
     }
 
     body {
@@ -343,18 +343,19 @@
     /* SAT Marquee & Modal Styles */
     .sat-marquee {
       width: 100%;
-      background: #0a1e3b;
-      color: #ffffff;
-      padding: 10px 0;
-      font-weight: 800;
-      font-size: 14px;
-      letter-spacing: 0.5px;
+      background: linear-gradient(90deg, #f8f9ff 0%, #fff8f0 100%);
+      color: #1a1a2e;
+      padding: 4px 0;
+      font-weight: 700;
+      font-size: 11.5px;
+      letter-spacing: 0.4px;
       position: relative;
       top: auto;
       left: auto;
       z-index: 10;
       overflow: hidden;
       white-space: nowrap;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
     }
 
     .sat-marquee-content {
@@ -370,6 +371,7 @@
       0% {
         transform: translateX(0);
       }
+
       100% {
         transform: translateX(-50%);
       }
@@ -379,7 +381,7 @@
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(10, 25, 47, 0.95);
+      background: rgba(255, 255, 255, 0.95);
       backdrop-filter: blur(8px);
       z-index: 9999;
       align-items: center;
@@ -508,13 +510,171 @@
       opacity: 0;
     }
 
-    /* ── Freedom Day Hero Design (Image 2 Matching) ── */
+    /* ── Freedom Day Hero Design (Live Realistic Peacock Theme) ── */
     #hero {
       position: relative;
-      background: linear-gradient(135deg, #09182b 0%, #0e2b1e 50%, #0a1f14 100%);
+      background: #060d1f;
       overflow: hidden;
       padding-top: 30px;
       padding-bottom: 50px;
+    }
+
+    /* Live & Realistic Saraswathi Background (Pure Vivid Artwork - No Whites / No Haze) */
+    .saraswathi-hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      overflow: hidden;
+      background: #060d1f;
+    }
+
+    .saraswathi-hero-bg-img {
+      position: absolute;
+      inset: -4%;
+      width: 110%;
+      height: 108%;
+      background-image: url('assets/vijayadasami_offer.jpeg');
+      background-size: cover;
+      background-position: center 36%;
+      opacity: 0.80;
+      mix-blend-mode: normal;
+      filter: contrast(1.15) saturate(1.22) brightness(0.98);
+      animation: saraswathiLiveDrift 30s ease-in-out infinite alternate;
+      transform-origin: 75% 45%;
+    }
+
+    @keyframes saraswathiLiveDrift {
+      0% {
+        transform: scale(1.05) translate(0, 0);
+      }
+
+      50% {
+        transform: scale(1.12) translate(-1%, -0.8%);
+      }
+
+      100% {
+        transform: scale(1.18) translate(0.8%, 0.4%);
+      }
+    }
+
+    /* Subtle Dark Vignette To Eliminate White Sky Glare and Preserve Pristine Contrast */
+    .saraswathi-hero-vignette {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(6, 13, 31, 0.3) 0%, rgba(6, 13, 31, 0) 35%, rgba(6, 13, 31, 0.45) 100%);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* Live Floating Pure Golden Particles (No White Center) */
+    .saraswathi-particles {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .sp-dot {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle, #ffd700 0%, #f59e0b 65%, rgba(245, 158, 11, 0) 100%);
+      box-shadow: 0 0 8px #ffd700, 0 0 16px rgba(245, 158, 11, 0.75);
+      animation: sparkleFloat linear infinite;
+    }
+
+    .sp-1 {
+      width: 6px;
+      height: 6px;
+      left: 58%;
+      bottom: 8%;
+      animation-duration: 9s;
+      animation-delay: 0s;
+    }
+
+    .sp-2 {
+      width: 8px;
+      height: 8px;
+      left: 72%;
+      bottom: 5%;
+      animation-duration: 12s;
+      animation-delay: 2s;
+    }
+
+    .sp-3 {
+      width: 5px;
+      height: 5px;
+      left: 82%;
+      bottom: 12%;
+      animation-duration: 8s;
+      animation-delay: 4s;
+    }
+
+    .sp-4 {
+      width: 9px;
+      height: 9px;
+      left: 68%;
+      bottom: 15%;
+      animation-duration: 14s;
+      animation-delay: 1s;
+    }
+
+    .sp-5 {
+      width: 4px;
+      height: 4px;
+      left: 52%;
+      bottom: 22%;
+      animation-duration: 10s;
+      animation-delay: 3s;
+    }
+
+    .sp-6 {
+      width: 7px;
+      height: 7px;
+      left: 78%;
+      bottom: 18%;
+      animation-duration: 11s;
+      animation-delay: 5s;
+    }
+
+    .sp-7 {
+      width: 5px;
+      height: 5px;
+      left: 63%;
+      bottom: 25%;
+      animation-duration: 9.5s;
+      animation-delay: 1.5s;
+    }
+
+    .sp-8 {
+      width: 8px;
+      height: 8px;
+      left: 88%;
+      bottom: 10%;
+      animation-duration: 13s;
+      animation-delay: 3.5s;
+    }
+
+    @keyframes sparkleFloat {
+      0% {
+        transform: translateY(0) scale(0.6);
+        opacity: 0;
+      }
+
+      25% {
+        opacity: 0.9;
+        transform: translateY(-90px) scale(1.1);
+      }
+
+      80% {
+        opacity: 0.8;
+        transform: translateY(-380px) scale(0.9);
+      }
+
+      100% {
+        transform: translateY(-520px) scale(0.4);
+        opacity: 0;
+      }
     }
 
     .fd-bg-streaks {
@@ -536,7 +696,7 @@
       left: -150px;
       width: 1000px;
       height: 320px;
-      background: linear-gradient(120deg, rgba(255, 153, 51, 0.8), rgba(255, 153, 51, 0.25), transparent);
+      background: linear-gradient(120deg, rgba(245, 196, 0, 0.15), rgba(245, 196, 0, 0.05), transparent);
       filter: blur(45px);
       opacity: 0.85;
     }
@@ -546,7 +706,7 @@
       left: 5%;
       width: 1100px;
       height: 340px;
-      background: linear-gradient(120deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.08), transparent);
+      background: linear-gradient(120deg, rgba(26, 79, 214, 0.08), rgba(26, 79, 214, 0.03), transparent);
       filter: blur(55px);
       opacity: 0.75;
     }
@@ -556,7 +716,7 @@
       right: -120px;
       width: 1000px;
       height: 320px;
-      background: linear-gradient(120deg, rgba(19, 136, 8, 0.85), rgba(40, 167, 69, 0.25), transparent);
+      background: linear-gradient(120deg, rgba(147, 51, 234, 0.1), rgba(147, 51, 234, 0.04), transparent);
       filter: blur(45px);
       opacity: 0.9;
     }
@@ -597,9 +757,9 @@
     }
 
     .fd-headline {
-      font-family: 'Sora', sans-serif;
+      font-family: 'Outfit', 'Sora', sans-serif;
       font-size: 40px;
-      font-weight: 900;
+      font-weight: 500;
       line-height: 1.15;
       letter-spacing: -0.5px;
       margin: 0;
@@ -613,28 +773,36 @@
     }
 
     .fd-hl-saffron {
-      color: #ff9933;
-      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+      background: linear-gradient(135deg, #ffd700 0%, #ffb703 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+      color: #ffb703;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
     }
 
     .fd-hl-white {
       color: #ffffff;
-      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.95), 0 0 25px rgba(255, 255, 255, 0.4);
     }
 
     .fd-hl-green {
-      color: #28a745;
-      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+      background: linear-gradient(135deg, #38bdf8 0%, #06b6d4 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+      color: #38bdf8;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
     }
 
     .fd-sub {
-      color: #ffffff;
+      color: #374151;
       font-weight: 800;
       font-size: 18px;
       line-height: 1.35;
       margin: 16px 0 24px;
       letter-spacing: 0.5px;
-      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.95);
+      text-shadow: none;
     }
 
     @media (max-width: 768px) {
@@ -764,15 +932,15 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      color: rgba(255, 255, 255, 0.95);
+      color: #374151;
       font-size: 13px;
       font-weight: 700;
       margin-top: 14px;
     }
 
     .fd-iso-badge {
-      background: #445b73;
-      /* solid background instead of rgba */
+      background: rgba(26, 79, 214, 0.1);
+      color: #1a4fd6;
       padding: 3px 12px;
       border-radius: 12px;
     }
@@ -867,7 +1035,7 @@
 
     /* Modern Color Scheme (Mild & Different) */
     #hero {
-      background: linear-gradient(135deg, #f0f7ff 0%, #ffffff 100%);
+      background: #060d1f;
     }
 
     #features {
@@ -1245,49 +1413,57 @@
   <!-- ══════════════════════════════════
   HERO & FREEDOM OFFER
 ══════════════════════════════════ -->
-  <!-- Top Independence Day Marquee Ticker -->
+  <!-- Top Vijayadasami Offer Marquee Ticker -->
   <div id="top-banner">
-    <div style="background: linear-gradient(90deg, #ff9933 0%, #e67e00 30%, #0a1e3b 50%, #138808 100%); height: 3px; width: 100%;"></div>
+    <div
+      style="background: linear-gradient(90deg, #f5c400 0%, #ff6b6b 30%, #9333ea 50%, #f5c400 100%); height: 2px; width: 100%;">
+    </div>
     <div class="sat-marquee"
-      style="background:#0a1e3b;color:#ffffff;padding:9px 0;font-weight:800;font-size:13px;letter-spacing:0.6px;white-space:nowrap;">
+      style="background:linear-gradient(90deg, #fffdf5 0%, #f8f5ff 100%);color:#1a1a2e;padding:4px 0;font-weight:700;font-size:11.5px;line-height:1.2;letter-spacing:0.5px;white-space:nowrap;border-bottom:1px solid rgba(0, 0, 0, 0.08);">
       <div class="sat-marquee-content">
-        <span style="font-size:15px;">🇮🇳</span>
-        <b style="color:#ff9933;">INDIA'S 80TH INDEPENDENCE DAY</b>
-        <span style="color:rgba(255,255,255,0.5);">•</span>
-        <b style="color:#ffffff;">15TH AUGUST 2026</b>
-        <span style="color:rgba(255,255,255,0.5);">•</span>
-        <b style="color:#4ade80;">🔥 65% OFF ON EACH COURSE!</b>
-        <span style="color:rgba(255,255,255,0.5);">•</span>
-        <b style="color:#ff9933;">FREE GIFT ON ENROLLMENT!</b>
-        <span style="color:rgba(255,255,255,0.5);">•</span>
-        <span style="font-size:15px;">⏰</span>
-        <b style="background:linear-gradient(90deg,#ff4444,#ff9933);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-size:14px;">LAST DAY: 15TH AUGUST — HURRY!</b>
-        <span style="color:rgba(255,255,255,0.5);">•</span>
-        <span style="font-size:15px;">🎁</span>
-        <b style="color:#ffffff;">ENROLL NOW — DON'T MISS OUT!</b>
-        <span style="color:rgba(255,255,255,0.5);">•</span>
-        <span style="font-size:15px;">🇮🇳</span>
-        <b style="color:#ff9933;">INDIA'S 80TH INDEPENDENCE DAY</b>
-        <span style="color:rgba(255,255,255,0.5);">•</span>
-        <b style="color:#ffffff;">15TH AUGUST 2026</b>
-        <span style="color:rgba(255,255,255,0.5);">•</span>
-        <b style="color:#4ade80;">🔥 65% OFF ON EACH COURSE!</b>
-        <span style="color:rgba(255,255,255,0.5);">•</span>
-        <b style="color:#ff9933;">FREE GIFT ON ENROLLMENT!</b>
-        <span style="color:rgba(255,255,255,0.5);">•</span>
-        <span style="font-size:15px;">⏰</span>
-        <b style="background:linear-gradient(90deg,#ff4444,#ff9933);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-size:14px;">LAST DAY: 15TH AUGUST — HURRY!</b>
-        <span style="color:rgba(255,255,255,0.5);">•</span>
-        <span style="font-size:15px;">🎁</span>
-        <b style="color:#ffffff;">ENROLL NOW — DON'T MISS OUT!</b>
+        <span style="font-size:13px;">🪔</span>
+        <b style="color:#9333ea;">VIJAYADASAMI SPECIAL OFFER LIVE!</b>
+        <span style="color:rgba(0,0,0,0.25);">•</span>
+        <b style="color:#0d1b3e;">SARASWATHI POOJA & VIDYARAMBAM ADMISSIONS</b>
+        <span style="color:rgba(0,0,0,0.25);">•</span>
+        <b style="color:#16a34a;">🔥 SPECIAL CONCESSION ON ALL COURSES!</b>
+        <span style="color:rgba(0,0,0,0.25);">•</span>
+        <span style="font-size:13px;">🎁</span>
+        <b style="color:#dc2626;">FREE FESTIVE GIFT PACK ON ENROLLMENT!</b>
+        <span style="color:rgba(0,0,0,0.25);">•</span>
+        <span style="font-size:13px;">⏰</span>
+        <b
+          style="background:linear-gradient(90deg,#9333ea,#d97706);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-size:12px;">LIMITED
+          SEATS — AVAIL VIJAYADASAMI OFFER NOW!</b>
+        <span style="color:rgba(0,0,0,0.25);">•</span>
+        <span style="font-size:13px;">🪷</span>
+        <b style="color:#9333ea;">'சரஸ்வதி நமஸ்துப்யம் வரதே காமரூபிணி வித்யாரம்பம் கரிஷ்யாமி சித்திர் பவதுமேசதா'</b>
       </div>
     </div>
-    <div style="background: linear-gradient(90deg, #138808 0%, #0a1e3b 50%, #ff9933 70%, #e67e00 100%); height: 3px; width: 100%;"></div>
+    <div
+      style="background: linear-gradient(90deg, #9333ea 0%, #f5c400 50%, #ff6b6b 70%, #9333ea 100%); height: 2px; width: 100%;">
+    </div>
   </div>
 
-  <section id="hero"
-    style="padding-top:40px;padding-bottom:60px;position:relative;background: linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url('Gemini_Generated_Image_hi2tw9hi2tw9hi2t.png') no-repeat top center / auto;overflow:hidden;"
+  <section id="hero" style="padding-top:40px;padding-bottom:60px;position:relative;background:#060d1f;overflow:hidden;"
     class="hero-section">
+
+    <!-- Live & Realistic Saraswathi Background (Pure Artwork - Whites Removed) -->
+    <div class="saraswathi-hero-bg" aria-hidden="true">
+      <div class="saraswathi-hero-bg-img"></div>
+      <div class="saraswathi-hero-vignette"></div>
+      <!-- Live Floating Golden Sparkle Particles -->
+      <div class="saraswathi-particles">
+        <span class="sp-dot sp-1"></span>
+        <span class="sp-dot sp-2"></span>
+        <span class="sp-dot sp-3"></span>
+        <span class="sp-dot sp-4"></span>
+        <span class="sp-dot sp-5"></span>
+        <span class="sp-dot sp-6"></span>
+        <span class="sp-dot sp-7"></span>
+        <span class="sp-dot sp-8"></span>
+      </div>
+    </div>
 
     <!-- Mobile Header (Visible only on mobile via CSS) -->
     <div class="wrap" style="position:relative; z-index:12;">
@@ -1311,189 +1487,186 @@
 
         <!-- LEFT -->
         <div class="reveal">
-          <h1 class="hero-h1">
-            <span class="fd-hl-saffron">Best Software</span><br>
-            <span class="fd-hl-white">Training Institute</span><br>
-            <span class="fd-hl-green">in Walajapet</span>
+          <h1 class="hero-h1"
+            style="font-family:'Outfit','Sora',sans-serif;color:#ffffff;font-weight:700;letter-spacing:-0.5px;text-shadow:0 2px 12px rgba(0,0,0,0.9);">
+            <span class="fd-hl-saffron"
+              style="background:none;-webkit-text-fill-color:#ffc107;color:#ffc107;display:inline-block;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,0.95), 0 0 20px rgba(255,193,7,0.45);">Auspicious
+              Vidyarambam</span><br>
+            <span class="fd-hl-white"
+              style="color:#ffffff;font-weight:800;text-shadow:0 2px 12px rgba(0,0,0,0.95), 0 0 25px rgba(255,255,255,0.5);">Vijayadasami
+              Offer</span><br>
+            <span class="fd-hl-green"
+              style="background:none;-webkit-text-fill-color:#38bdf8;color:#38bdf8;display:inline-block;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,0.95), 0 0 20px rgba(56,189,248,0.45);">at
+              CSC Walajapet</span>
           </h1>
-          <p class="hero-p" style="font-size: 15px; color: rgba(255,255,255,0.92); line-height: 1.65; max-width: 530px;">
-            CSC Computer Software College is widely recognized as the premier IT training institute in Walajapet. We
-            offer industry-certified Diploma & Certificate courses in Python, Java, AI, and TallyPrime.
+          <p class="hero-p"
+            style="font-size: 16px; color: #f8fafc; font-weight: 500; line-height: 1.65; max-width: 530px; text-shadow: 0 1px 6px rgba(0,0,0,0.95), 0 2px 14px rgba(0,0,0,0.85);">
+            Start your IT and accounting career on this sacred festival of learning. CSC Computer Software College
+            Walajapet offers ISO 9001:2015 certified training in Python, Java, AI, and TallyPrime.
           </p>
 
 
-          <!-- FREEDOM OFFER DETAILS (Pamphlet Style Card) -->
+          <!-- VIJAYADASAMI OFFER DETAILS (Peacock Theme Unique Structure) -->
           <div id="freedom-offer-card"
-            style="border-radius:14px;margin:12px 0;max-width:460px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,0.6);animation:cardFloat 4s ease-in-out infinite;">
+            style="border-radius:18px;margin:14px 0;max-width:490px;overflow:hidden;box-shadow:0 12px 35px rgba(2,132,199,0.14), 0 2px 8px rgba(0,0,0,0.04);border:1.5px solid rgba(2,132,199,0.3);background:#fff;">
 
-            <!-- Header: Amber-to-Green gradient like pamphlet -->
+            <!-- Peacock Header: Cyan-to-Navy-to-Teal Gradient -->
             <div
-              style="background:linear-gradient(90deg,#e67e00 0%,#ff9933 40%,#138808 100%);padding:8px 14px;display:flex;align-items:center;justify-content:space-between;">
+              style="background:linear-gradient(135deg,#0284c7 0%,#002b87 55%,#0d9488 100%);padding:11px 18px;display:flex;align-items:center;justify-content:space-between;">
               <div style="display:flex;align-items:center;gap:8px;">
-                <span style="font-size:13px;letter-spacing:0.3px;color:rgba(255,255,255,0.75);font-weight:700;font-style:italic;">IN</span>
-                <span style="color:#fff;font-weight:900;font-size:13px;letter-spacing:0.8px;text-shadow:0 2px 6px rgba(0,0,0,0.4);text-transform:uppercase;">FREEDOM OFFER LIVE!</span>
+                <span style="font-size:18px;">🦚</span>
+                <span
+                  style="color:#fff;font-weight:900;font-size:13.5px;letter-spacing:0.8px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,0.3);">VIJAYADASAMI
+                  OFFER LIVE!</span>
               </div>
               <span
-                style="background:#fff;color:#0a1e3b;font-size:9px;font-weight:900;padding:4px 10px;border-radius:20px;letter-spacing:0.6px;box-shadow:0 3px 10px rgba(0,0,0,0.25);text-transform:uppercase;">15 AUG ONLY</span>
+                style="background:#f5c400;color:#002b87;font-size:10px;font-weight:900;padding:4px 12px;border-radius:20px;letter-spacing:0.5px;box-shadow:0 2px 8px rgba(0,0,0,0.15);text-transform:uppercase;">VIDYARAMBAM
+                SPECIAL</span>
             </div>
 
-            <!-- Body: Dark background like screenshot -->
-            <div style="background:#1a2035;padding:10px 14px;">
+            <!-- Card Body: Peacock Ambient Tinted -->
+            <div
+              style="background:linear-gradient(180deg, #f0fdfa 0%, #ffffff 40%, #f0f9ff 100%);padding:14px 18px;display:flex;flex-direction:column;gap:12px;">
 
-              <!-- Headline -->
-              <p style="color:#ffffff;font-size:12px;font-weight:800;margin:0 0 8px;letter-spacing:0.2px;line-height:1.4;">
-                🎁 Get <span style="color:#ff9933;font-size:15px;font-weight:900;">65% OFF</span> on each course +
-                <strong style="color:#4ade80;">Free Gift Pack</strong> on enrollment!
-                <span style="color:#ff4444;font-size:10px;"> ⏰ Last day: 15th Aug!</span>
-              </p>
-
-              <!-- 2x2 Feature Tiles -->
-              <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;">
-
-                <!-- Tile 1: Exclusive Discounts (amber) -->
-                <div
-                  style="background:#262d42;border:1px solid rgba(255,153,51,0.4);border-radius:8px;padding:6px 8px;display:flex;align-items:center;gap:8px;">
-                  <div style="width:26px;height:26px;background:rgba(255,153,51,0.18);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-                    <span style="font-size:13px;font-weight:900;color:#ff9933;">%</span>
-                  </div>
-                  <div>
-                    <div style="color:#fff;font-size:10px;font-weight:800;line-height:1.2;">Exclusive</div>
-                    <div style="color:#ff9933;font-size:9px;font-weight:700;">Discounts</div>
-                  </div>
-                </div>
-
-                <!-- Tile 2: Free Study Materials (green) -->
-                <div
-                  style="background:#262d42;border:1px solid rgba(74,222,128,0.4);border-radius:8px;padding:6px 8px;display:flex;align-items:center;gap:8px;">
-                  <div style="width:26px;height:26px;background:rgba(74,222,128,0.15);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-                    <span style="font-size:13px;">📚</span>
-                  </div>
-                  <div>
-                    <div style="color:#fff;font-size:10px;font-weight:800;line-height:1.2;">Free Study</div>
-                    <div style="color:#4ade80;font-size:9px;font-weight:700;">Materials</div>
-                  </div>
-                </div>
-
-                <!-- Tile 3: Free Soft Skills (amber) -->
-                <div
-                  style="background:#262d42;border:1px solid rgba(255,153,51,0.4);border-radius:8px;padding:6px 8px;display:flex;align-items:center;gap:8px;">
-                  <div style="width:26px;height:26px;background:rgba(255,153,51,0.18);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-                    <span style="font-size:13px;">🎓</span>
-                  </div>
-                  <div>
-                    <div style="color:#fff;font-size:10px;font-weight:800;line-height:1.2;">Free Soft Skills</div>
-                    <div style="color:#ff9933;font-size:9px;font-weight:700;">Training</div>
-                  </div>
-                </div>
-
-                <!-- Tile 4: ISO Certified Diploma (green) -->
-                <div
-                  style="background:#262d42;border:1px solid rgba(74,222,128,0.4);border-radius:8px;padding:6px 8px;display:flex;align-items:center;gap:8px;">
-                  <div style="width:26px;height:26px;background:rgba(74,222,128,0.15);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-                    <span style="font-size:13px;">🏅</span>
-                  </div>
-                  <div>
-                    <div style="color:#fff;font-size:10px;font-weight:800;line-height:1.2;">ISO Certified</div>
-                    <div style="color:#4ade80;font-size:9px;font-weight:700;">Diploma</div>
-                  </div>
-                </div>
-
-              </div>
-
-              <!-- Countdown + Enroll row -->
+              <!-- Sloka Banner -->
               <div
-                style="background:#262d42;border-radius:8px;padding:8px 10px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;border:1px solid rgba(255,255,255,0.08);">
+                style="background:rgba(2,132,199,0.06);border:1px solid rgba(2,132,199,0.2);border-radius:8px;padding:8px 12px;text-align:center;">
+                <span style="color:#002b87;font-size:11.5px;font-weight:700;display:block;line-height:1.4;">
+                  🌸 'சரஸ்வதி நமஸ்துப்யம் வரதே காமரூபிணி வித்யாரம்பம் கரிஷ்யாமி சித்திர் பவதுமேசதா'
+                </span>
+              </div>
 
-                <!-- Timer -->
-                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-                  <span style="font-size:13px;">⏱️</span>
-                  <span id="cd-label" style="font-size:9px;font-weight:900;color:#ff9933;text-transform:uppercase;letter-spacing:0.6px;white-space:nowrap;">OFFER ENDS:</span>
-                  <div style="display:flex;gap:3px;align-items:center;">
-                    <!-- Days -->
-                    <div style="background:#1a2035;border:1px solid rgba(255,255,255,0.15);border-radius:6px;padding:3px 6px;text-align:center;min-width:32px;">
-                      <span id="cd-days" style="font-weight:900;font-size:13px;color:#fff;display:block;line-height:1;">00</span>
-                      <span style="font-size:6px;color:#9ca3af;text-transform:uppercase;font-weight:700;">DAYS</span>
-                    </div>
-                    <span style="color:#ff9933;font-weight:900;font-size:13px;line-height:1;">:</span>
-                    <!-- Hours -->
-                    <div style="background:#1a2035;border:1px solid rgba(255,255,255,0.15);border-radius:6px;padding:3px 6px;text-align:center;min-width:32px;">
-                      <span id="cd-hrs" style="font-weight:900;font-size:13px;color:#fff;display:block;line-height:1;">00</span>
-                      <span style="font-size:6px;color:#9ca3af;text-transform:uppercase;font-weight:700;">HRS</span>
-                    </div>
-                    <span style="color:#ff9933;font-weight:900;font-size:13px;line-height:1;">:</span>
-                    <!-- Minutes -->
-                    <div style="background:#1a2035;border:1px solid rgba(255,255,255,0.15);border-radius:6px;padding:3px 6px;text-align:center;min-width:32px;">
-                      <span id="cd-min" style="font-weight:900;font-size:13px;color:#fff;display:block;line-height:1;">00</span>
-                      <span style="font-size:6px;color:#9ca3af;text-transform:uppercase;font-weight:700;">MIN</span>
-                    </div>
-                    <span style="color:#ff9933;font-weight:900;font-size:13px;line-height:1;">:</span>
-                    <!-- Seconds -->
-                    <div style="background:#1a2035;border:1px solid rgba(255,255,255,0.15);border-radius:6px;padding:3px 6px;text-align:center;min-width:32px;">
-                      <span id="cd-sec" style="font-weight:900;font-size:13px;color:#fff;display:block;line-height:1;">00</span>
-                      <span style="font-size:6px;color:#9ca3af;text-transform:uppercase;font-weight:700;">SEC</span>
-                    </div>
-                  </div>
+              <!-- Main Highlight: Special Fee Concession Banner -->
+              <div
+                style="background:#fff;border-left:4px solid #0284c7;border-radius:10px;padding:10px 14px;box-shadow:0 2px 10px rgba(2,132,199,0.08);border-top:1px solid rgba(2,132,199,0.12);border-right:1px solid rgba(2,132,199,0.12);border-bottom:1px solid rgba(2,132,199,0.12);display:flex;align-items:center;gap:12px;">
+                <div
+                  style="width:36px;height:36px;background:linear-gradient(135deg,#0284c7,#002b87);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:16px;flex-shrink:0;box-shadow:0 3px 8px rgba(2,132,199,0.3);">
+                  %
+                </div>
+                <div>
+                  <div style="color:#002b87;font-weight:800;font-size:13px;line-height:1.3;">Special Festive Fee
+                    Concession</div>
+                  <div style="color:#0d9488;font-size:11px;font-weight:600;margin-top:2px;">Avail exclusive festival
+                    discounts on Python, Java, AI &amp; TallyPrime</div>
+                </div>
+              </div>
+
+              <!-- 3 Core Perks: Unique 3-Card Row -->
+              <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;">
+                <!-- Perk 1: Gift Pack -->
+                <div
+                  style="background:#fff;border:1px solid rgba(2,132,199,0.15);border-radius:8px;padding:8px;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,0.03);">
+                  <div style="font-size:16px;margin-bottom:2px;">🎁</div>
+                  <div style="color:#0f172a;font-weight:800;font-size:10.5px;line-height:1.2;">Free Festive</div>
+                  <div style="color:#0284c7;font-weight:700;font-size:9.5px;margin-top:1px;">Gift Pack</div>
                 </div>
 
-                <!-- Enroll Button -->
-                <a href="#contact"
-                  style="background:linear-gradient(135deg,#ff9933,#e67e00);color:#fff;font-weight:900;font-size:11px;padding:8px 16px;border-radius:8px;text-decoration:none;box-shadow:0 4px 14px rgba(255,153,51,0.5);transition:transform 0.2s,box-shadow 0.2s;white-space:nowrap;letter-spacing:0.3px;"
-                  onmouseover="this.style.transform='scale(1.06)';this.style.boxShadow='0 8px 26px rgba(255,153,51,0.7)'"
-                  onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 4px 14px rgba(255,153,51,0.5)'">
-                  Enroll Now →
-                </a>
+                <!-- Perk 2: Authorized Materials -->
+                <div
+                  style="background:#fff;border:1px solid rgba(2,132,199,0.15);border-radius:8px;padding:8px;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,0.03);">
+                  <div style="font-size:16px;margin-bottom:2px;">📚</div>
+                  <div style="color:#0f172a;font-weight:800;font-size:10.5px;line-height:1.2;">Official CSC</div>
+                  <div style="color:#0d9488;font-weight:700;font-size:9.5px;margin-top:1px;">Course Kits</div>
+                </div>
 
+                <!-- Perk 3: ISO Recognized -->
+                <div
+                  style="background:#fff;border:1px solid rgba(2,132,199,0.15);border-radius:8px;padding:8px;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,0.03);">
+                  <div style="font-size:16px;margin-bottom:2px;">🏅</div>
+                  <div style="color:#0f172a;font-weight:800;font-size:10.5px;line-height:1.2;">ISO 9001:2015</div>
+                  <div style="color:#002b87;font-weight:700;font-size:9.5px;margin-top:1px;">Certified</div>
+                </div>
               </div>
+
+              <!-- Bottom CTA Action Bar (No Timer) -->
+              <div
+                style="background:#fff;border-radius:10px;padding:8px 12px;border:1px solid rgba(2,132,199,0.2);display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 2px 8px rgba(2,132,199,0.06);">
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <span
+                    style="width:8px;height:8px;background:#10b981;border-radius:50%;display:inline-block;box-shadow:0 0 8px #10b981;"></span>
+                  <span style="color:#002b87;font-weight:800;font-size:11px;letter-spacing:0.3px;">Limited Festive
+                    Seats</span>
+                </div>
+                <a href="#contact"
+                  style="background:linear-gradient(135deg,#0284c7 0%,#002b87 100%);color:#fff;font-weight:800;font-size:12px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 4px 14px rgba(2,132,199,0.35);transition:transform 0.2s,box-shadow 0.2s;white-space:nowrap;"
+                  onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 20px rgba(2,132,199,0.5)'"
+                  onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 14px rgba(2,132,199,0.35)'">
+                  Avail Offer Now →
+                </a>
+              </div>
+
             </div>
           </div>
 
         </div>
 
-        <!-- RIGHT: Photo Showcase Cards -->
-        <div class="hero-cards reveal" style="display: flex; flex-direction: column; gap: 18px; align-items: center; margin-top: -10px;">
-          <!-- Lab Image with Glowing Badge Overlaid -->
+        <!-- RIGHT: Vijayadasami Offer Poster & Photo Showcase -->
+        <div class="hero-cards reveal"
+          style="display: flex; flex-direction: column; gap: 14px; align-items: center; margin-top: -10px; width: 100%;">
+
+          <!-- Vijayadasami Offer Poster Card (Fitted Snugly to Poster) -->
           <div
-            style="position: relative; width: 100%; border-radius: 18px; overflow: hidden; box-shadow: 0 18px 45px rgba(0,0,0,0.65); border: 2.5px solid rgba(255, 153, 51, 0.6); background: #0a1e3b;">
-            <img src="assets/Lab.jpeg" alt="Modern computer lab at CSC Computer Software College Walajapet"
-              style="width: 100%; height: 275px; object-fit: cover; display: block; transition: transform 0.4s ease;"
-              onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
+            style="position: relative; width: 100%; max-width: 310px; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.12); border: 1px solid rgba(0,0,0,0.08); background: #fff; cursor: pointer; transition: transform 0.3s ease, box-shadow 0.3s ease;"
+            onclick="openImageModal('assets/vijayadasami_offer.jpeg')"
+            title="Click to view full Vijayadasami offer poster"
+            onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 14px 35px rgba(0,0,0,0.18)'"
+            onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 10px 30px rgba(0,0,0,0.12)'">
+            <img src="assets/vijayadasami_offer.jpeg" alt="CSC Computer Software College Vijayadasami Offer Poster"
+              style="width: 100%; height: auto; display: block;">
+
             <div
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #f5c400, #ff9933); color: #0d1b3e; font-weight: 900; font-size: 11px; padding: 7px 16px; border-radius: 20px; box-shadow: 0 6px 20px rgba(0,0,0,0.4); text-transform: uppercase; letter-spacing: 0.8px; display: flex; align-items: center; gap: 8px;">
-              <span style="width: 8px; height: 8px; background: #0d1b3e; border-radius: 50%;"></span> Admissions Open 2025-26
+              style="position: absolute; top: 10px; right: 10px; background: rgba(13, 27, 62, 0.88); backdrop-filter: blur(6px); color: #ffd700; font-weight: 800; font-size: 10px; padding: 5px 12px; border-radius: 20px; border: 1px solid rgba(255,215,0,0.35); text-transform: uppercase; letter-spacing: 0.5px; display: flex; align-items: center; gap: 5px; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">
+              🪔 Offer Poster
             </div>
-          </div>
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; width: 100%;">
+
             <div
-              style="position: relative; border-radius: 16px; overflow: hidden; box-shadow: 0 12px 30px rgba(0,0,0,0.55); border: 2px solid rgba(0, 230, 118, 0.5); background: #0a1e3b;">
-              <img src="assets/Classroom.jpeg" alt="Well-equipped smart classroom at CSC Walajapet"
-                style="width: 100%; height: 165px; object-fit: cover; display: block; transition: transform 0.4s ease;"
-                onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-              <div
-                style="position: absolute; bottom: 0; left: 0; right: 0; padding: 10px 14px; background: linear-gradient(180deg, transparent 0%, rgba(10, 25, 47, 0.95) 100%); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.3px;">
-                Modern Classroom</div>
-            </div>
-            <div
-              style="position: relative; border-radius: 16px; overflow: hidden; box-shadow: 0 12px 30px rgba(0,0,0,0.55); border: 2px solid rgba(0, 230, 118, 0.5); background: #0a1e3b;">
-              <img src="assets/Frontlook.jpg" alt="Entrance of CSC Computer Software College in Walajapet"
-                style="width: 100%; height: 165px; object-fit: cover; display: block; transition: transform 0.4s ease;"
-                onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-              <div
-                style="position: absolute; bottom: 0; left: 0; right: 0; padding: 10px 14px; background: linear-gradient(180deg, transparent 0%, rgba(10, 25, 47, 0.95) 100%); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.3px;">
-                College Entrance</div>
+              style="position: absolute; bottom: 0; left: 0; right: 0; padding: 7px 10px; background: linear-gradient(180deg, transparent 0%, rgba(13, 27, 62, 0.9) 100%); color: #fff; font-size: 10.5px; font-weight: 700; text-align: center; letter-spacing: 0.2px;">
+              🔍 Click to Enlarge Poster
             </div>
           </div>
 
-          <div class="hero-meta" style="display:flex;flex-direction:column;gap:18px;max-width:100%;width:100%;margin-top:10px;">
-            <div class="hero-addr" style="display:flex;align-items:center;gap:8px;color:rgba(255,255,255,0.85);font-size:13px;font-weight:500;">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <!-- Modern Lab & Smart Classroom Showcase -->
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; max-width: 310px;">
+            <div
+              style="position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); border: 1px solid rgba(0,0,0,0.08); background: #fff;">
+              <img src="assets/Lab.jpeg" alt="Modern computer lab at CSC Computer Software College Walajapet"
+                style="width: 100%; height: 105px; object-fit: cover; display: block; transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+              <div
+                style="position: absolute; bottom: 0; left: 0; right: 0; padding: 5px 8px; background: linear-gradient(180deg, transparent 0%, rgba(13, 27, 62, 0.85) 100%); color: #fff; font-size: 10.5px; font-weight: 700;">
+                Modern Lab</div>
+            </div>
+            <div
+              style="position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); border: 1px solid rgba(0,0,0,0.08); background: #fff;">
+              <img src="assets/Classroom.jpeg" alt="Well-equipped smart classroom at CSC Walajapet"
+                style="width: 100%; height: 105px; object-fit: cover; display: block; transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+              <div
+                style="position: absolute; bottom: 0; left: 0; right: 0; padding: 5px 8px; background: linear-gradient(180deg, transparent 0%, rgba(13, 27, 62, 0.85) 100%); color: #fff; font-size: 10.5px; font-weight: 700;">
+                Smart Classroom</div>
+            </div>
+          </div>
+
+          <div class="hero-meta"
+            style="display:flex;flex-direction:column;gap:16px;max-width:100%;width:100%;margin-top:5px;">
+            <div class="hero-addr"
+              style="display:flex;align-items:center;gap:8px;color:#1e293b;font-size:13px;font-weight:600;text-shadow:none;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2.2">
                 <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
                 <circle cx="12" cy="9" r="2.5" />
               </svg>
               54A, Kamarajar Street, Walajapet – 632 513 | Ph: 9003803703
             </div>
             <div class="hero-btns" style="display:flex;gap:12px;flex-wrap:wrap;">
-              <a href="#courses" class="btn btn-blue">Explore Courses</a>
-              <a href="tel:9003803703" class="btn btn-outline">Call Us Now</a>
+              <a href="#courses" class="btn btn-blue"
+                style="background:linear-gradient(135deg, #0284c7 0%, #002b87 100%);color:#fff;border:none;font-weight:800;box-shadow:0 4px 15px rgba(2,132,199,0.35);transition:transform 0.2s,box-shadow 0.2s;"
+                onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 22px rgba(2,132,199,0.5)'"
+                onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 15px rgba(2,132,199,0.35)'">Explore
+                Courses</a>
+              <a href="tel:9003803703" class="btn btn-outline"
+                style="border:2px solid #002b87;color:#002b87;background:#fff;font-weight:700;transition:all 0.2s;"
+                onmouseover="this.style.background='#002b87';this.style.color='#fff'"
+                onmouseout="this.style.background='#fff';this.style.color='#002b87'">Call Us Now</a>
             </div>
 
           </div>
@@ -2037,23 +2210,25 @@
 
       </div><!-- /courses-grid -->
 
-      <!-- Freedom Offer Banner -->
+      <!-- Vijayadasami Offer Banner -->
       <div class="free-banner reveal"
-        style="background:linear-gradient(135deg,#0a1e3b 60%,#1a3a2a 100%);border:2px solid #ff9933;">
+        style="background:linear-gradient(135deg,#f8f5ff 50%,#fff8f0 100%);border:2px solid #9333ea;box-shadow:0 8px 30px rgba(147, 51, 234, 0.1);margin-top:40px;border-radius:18px;display:flex;align-items:center;padding:20px;gap:24px;">
         <div class="free-tag"
-          style="background:linear-gradient(135deg,#ff9933,#138808);color:#fff;font-size:11px;line-height:1.2;text-align:center;padding:10px 14px;">
-          🇮🇳<br>FREE<br>GIFT</div>
-        <div class="free-info">
-          <div class="free-title" style="color:#fff;">🎉 Independence Day <span
-              style="color:#ff9933;font-weight:900;">Freedom Offer</span> — 15th August</div>
-          <div class="free-desc" style="color:#cde;">Avail our exclusive Freedom Offer &amp; get a FREE GIFT on
-            enrolment. Hurry up — limited period offer!</div>
+          style="background:linear-gradient(135deg,#9333ea,#d97706);color:#fff;font-size:12px;font-weight:900;line-height:1.2;text-align:center;padding:12px 16px;border-radius:12px;box-shadow:0 4px 15px rgba(147,51,234,0.25);flex-shrink:0;">
+          🪔<br>SPECIAL<br>OFFER</div>
+        <div class="free-info" style="flex:1;">
+          <div class="free-title" style="color:#0d1b3e;font-size:18px;font-weight:800;margin-bottom:6px;">🪷
+            Vijayadasami <span style="color:#9333ea;font-weight:900;">Vidyarambam Special Offer</span></div>
+          <div class="free-desc" style="color:#475569;font-size:13.5px;line-height:1.5;">Avail our exclusive
+            Vijayadasami fee concessions + get <b>Free Festive Gift Pack &amp; Study Materials</b> on enrollment. Start
+            your tech journey today!</div>
+          <div style="color:#9333ea;font-size:12px;font-weight:700;margin-top:6px;font-style:italic;">'சரஸ்வதி
+            நமஸ்துப்யம் வரதே காமரூபிணி வித்யாரம்பம் கரிஷ்யாமி சித்திர் பவதுமேசதா'</div>
         </div>
         <div class="free-pill"
-          style="cursor:pointer;transition:transform 0.2s;background:linear-gradient(90deg,#ff9933,#138808);color:#fff;border:none;box-shadow:0 4px 14px rgba(255,153,51,0.45);"
-          onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"
-          onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">🕊️ Enroll &amp;
-          Claim Gift <span>(Click)</span></div>
+          style="cursor:pointer;transition:transform 0.2s;background:linear-gradient(90deg,#9333ea,#7c3aed);color:#fff;border:none;box-shadow:0 4px 14px rgba(147,51,234,0.35);padding:14px 22px;border-radius:10px;font-weight:900;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;"
+          onclick="openVijayadasamiModal()" onmouseover="this.style.transform='scale(1.05)'"
+          onmouseout="this.style.transform='scale(1)'">🪔 Claim Offer Now <span>(Click)</span></div>
       </div>
 
     </div>
@@ -2600,66 +2775,98 @@
     <img id="modalImage" src="" alt="Big view" onclick="event.stopPropagation()">
   </div>
 
+  <!-- Floating Vijayadasami Offer Badge -->
+  <div id="vijayadasamiFloatingBtn" onclick="openVijayadasamiModal()"
+    style="position:fixed;bottom:24px;left:24px;z-index:999;background:linear-gradient(135deg,#0284c7,#002b87);color:#fff;padding:9px 16px;border-radius:30px;font-weight:800;font-size:12px;box-shadow:0 8px 25px rgba(2,132,199,0.5);cursor:pointer;display:flex;align-items:center;gap:8px;border:2px solid #ffffff;animation:pulseBadge 2.5s infinite;">
+    <span style="font-size:15px;">🦚</span> Vijayadasami Offer <span
+      style="background:#f5c400;color:#002b87;font-size:9.5px;font-weight:900;padding:2px 8px;border-radius:12px;">AVAIL
+      NOW</span>
+  </div>
+
+  <!-- Dedicated Vijayadasami Offer Modal -->
+  <div class="modal-overlay" id="vijayadasamiModal"
+    style="display:none;align-items:center;justify-content:center;background:rgba(13, 17, 39, 0.92);backdrop-filter:blur(8px);z-index:10001;position:fixed;inset:0;padding:20px;">
+    <div
+      style="background:linear-gradient(145deg, #13182e, #1a2038);border:2.5px solid #f5c400;border-radius:20px;max-width:850px;width:100%;max-height:92vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,0.8), 0 0 30px rgba(245,196,0,0.3);position:relative;color:#fff;padding:0;">
+      <!-- Header Bar -->
+      <div
+        style="background:linear-gradient(90deg, #9333ea, #d97706, #e63946);padding:14px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(245,196,0,0.3);">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span style="font-size:22px;">🪔</span>
+          <div>
+            <h3 style="margin:0;font-size:18px;font-weight:900;color:#fff;font-family:'Sora',sans-serif;">Vijayadasami
+              Vidyarambam Special Offer</h3>
+            <div style="font-size:11px;color:rgba(255,255,255,0.85);margin-top:2px;">CSC Computer Software College —
+              Walajapet</div>
+          </div>
+        </div>
+        <button onclick="closeVijayadasamiModal()"
+          style="background:rgba(255,255,255,0.2);border:none;color:#fff;font-size:24px;width:36px;height:36px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;line-height:1;transition:background 0.2s;"
+          onmouseover="this.style.background='rgba(255,255,255,0.4)'"
+          onmouseout="this.style.background='rgba(255,255,255,0.2)'">&times;</button>
+      </div>
+
+      <!-- Modal Body -->
+      <div style="padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;">
+        <!-- Left: Image Poster -->
+        <div style="text-align:center;">
+          <img src="assets/vijayadasami_offer.jpeg" alt="Vijayadasami Offer Banner"
+            style="width:100%;max-height:420px;object-fit:contain;border-radius:12px;border:2px solid #f5c400;box-shadow:0 8px 25px rgba(0,0,0,0.5);cursor:pointer;"
+            onclick="openImageModal('assets/vijayadasami_offer.jpeg')">
+          <div style="font-size:11px;color:#f5c400;margin-top:8px;font-weight:700;">🔍 Click poster to open full screen
+          </div>
+        </div>
+
+        <!-- Right: Details & Offer Form -->
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div
+            style="background:rgba(245,196,0,0.12);border:1px solid rgba(245,196,0,0.4);border-radius:10px;padding:12px;text-align:center;">
+            <div style="color:#ffd700;font-size:12px;font-weight:800;line-height:1.4;">
+              'சரஸ்வதி நமஸ்துப்யம் வரதே காமரூபிணி வித்யாரம்பம் கரிஷ்யாமி சித்திர் பவதுமேசதா'
+            </div>
+          </div>
+
+          <div style="font-size:13.5px;line-height:1.5;color:rgba(255,255,255,0.92);">
+            Start your digital learning on this auspicious Vijayadasami! Enroll now to claim:
+          </div>
+
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;font-size:13px;">
+            <li
+              style="display:flex;align-items:center;gap:8px;background:rgba(255,255,255,0.05);padding:8px 12px;border-radius:8px;">
+              <span style="color:#f5c400;">✔</span> <strong>Special Fee Concession</strong> on Python, Java, AI &amp;
+              TallyPrime
+            </li>
+            <li
+              style="display:flex;align-items:center;gap:8px;background:rgba(255,255,255,0.05);padding:8px 12px;border-radius:8px;">
+              <span style="color:#4ade80;">✔</span> <strong>CSC Authorized Courseware &amp; Study Materials</strong>
+            </li>
+            <li
+              style="display:flex;align-items:center;gap:8px;background:rgba(255,255,255,0.05);padding:8px 12px;border-radius:8px;">
+              <span style="color:#f5c400;">✔</span> <strong>FREE Festive Gift Pack</strong> on Enrollment
+            </li>
+            <li
+              style="display:flex;align-items:center;gap:8px;background:rgba(255,255,255,0.05);padding:8px 12px;border-radius:8px;">
+              <span style="color:#4ade80;">✔</span> <strong>ISO 9001:2015 Recognized Diploma</strong>
+            </li>
+          </ul>
+
+          <div style="margin-top:6px;display:flex;gap:10px;">
+            <a href="#contact" onclick="closeVijayadasamiModal()"
+              style="flex:1;background:linear-gradient(135deg,#f5c400,#d97706);color:#0d1127;font-weight:900;text-align:center;padding:12px;border-radius:10px;text-decoration:none;font-size:14px;box-shadow:0 4px 15px rgba(245,196,0,0.4);">
+              Avail Offer Now →
+            </a>
+            <a href="https://wa.me/919003803703?text=Hi%20CSC%20Walajapet,%20I%20want%20to%20know%20more%20about%20the%20Vijayadasami%20Offer!"
+              target="_blank"
+              style="background:#25d366;color:#fff;font-weight:900;padding:12px 16px;border-radius:10px;text-decoration:none;font-size:14px;display:inline-flex;align-items:center;gap:6px;">
+              💬 WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script src="script.js"></script>
-  <script>
-    (function () {
-      const labelEl = document.getElementById('cd-label');
-      const dEl = document.getElementById('cd-days');
-      const hEl = document.getElementById('cd-hrs');
-      const mEl = document.getElementById('cd-min');
-      const sEl = document.getElementById('cd-sec');
-
-      function getTomorrowStart(now) {
-        return new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 9, 0, 0, 0);
-      }
-
-      function getTargetEnd(now) {
-        let end = new Date(now.getFullYear(), 7, 16, 9, 0, 0, 0);
-        if (now > end) {
-          end = new Date(now.getFullYear() + 1, 7, 16, 9, 0, 0, 0);
-        }
-        return end;
-      }
-
-      function updateCountdown() {
-        const now = new Date();
-        const startDate = getTomorrowStart(now);
-        const endDate = getTargetEnd(now);
-        let targetDate;
-        let labelText = 'OFFER ENDS:';
-
-        if (now < startDate) {
-          targetDate = startDate;
-          labelText = 'OFFER STARTS:';
-        } else if (now <= endDate) {
-          targetDate = endDate;
-          labelText = 'OFFER ENDS:';
-        } else {
-          if (labelEl) labelEl.textContent = 'OFFER ENDED';
-          if (dEl) dEl.textContent = '00';
-          if (hEl) hEl.textContent = '00';
-          if (mEl) mEl.textContent = '00';
-          if (sEl) sEl.textContent = '00';
-          return;
-        }
-
-        const diff = Math.max(0, Math.floor((targetDate - now) / 1000));
-        const days = Math.floor(diff / 86400);
-        const hours = Math.floor((diff % 86400) / 3600);
-        const minutes = Math.floor((diff % 3600) / 60);
-        const seconds = diff % 60;
-
-        if (labelEl) labelEl.textContent = labelText;
-        if (dEl) dEl.textContent = String(days).padStart(2, '0');
-        if (hEl) hEl.textContent = String(hours).padStart(2, '0');
-        if (mEl) mEl.textContent = String(minutes).padStart(2, '0');
-        if (sEl) sEl.textContent = String(seconds).padStart(2, '0');
-      }
-
-      updateCountdown();
-      setInterval(updateCountdown, 1000);
-    })();
-  </script>
   <script>
     function openImageModal(src) {
       const modal = document.getElementById('imageModal');

@@ -524,9 +524,7 @@ absolute;
       .hero-p,
       .hero-addr,
       .hero-stats {
-        text-shadow: 0 
-4px 15px rgba(0, 0, 0, 
-0.8);
+        text-shadow: none;
       }
   
       #hero .wrap,
@@ -674,17 +672,18 @@ blink 1.4s infinite;
   
       .hero-h1 {
         font-family: 
-'Sora', sans-serif;
+'Outfit', 'Sora', sans-serif;
         font-weight: 
-800;
+500;
         font-size: 
 clamp(36px, 4.5vw, 
 60px);
-        color: #fff;
+        color: #002b87;
         line-height: 
-1.1;
+1.12;
         margin-bottom: 
 18px;
+        letter-spacing: -0.02em;
       }
   
       .hero-h1 em {

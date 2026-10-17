@@ -113,23 +113,13 @@ document.getElementById('enquiryForm').addEventListener('submit', function (even
                 });
 });
 
-// Freedom Offer Live Countdown Timer
-function startFreedomCountdown() {
-    const OFFER_END_HOUR = 9;
-    const OFFER_END_MINUTE = 0;
-    const OFFER_END_SECOND = 0;
-
-    function getTargetEnd(now) {
-        let end = new Date(now.getFullYear(), 7, 16, OFFER_END_HOUR, OFFER_END_MINUTE, OFFER_END_SECOND, 0);
-        if (now > end) {
-            end = new Date(now.getFullYear() + 1, 7, 16, OFFER_END_HOUR, OFFER_END_MINUTE, OFFER_END_SECOND, 0);
-        }
-        return end;
-    }
-
+// Vijayadasami Offer Live Countdown Timer
+function startVijayadasamiCountdown() {
     function updateCD() {
         const now = new Date();
-        const endDate = getTargetEnd(now);
+        // Target: 5 days dynamic festive countdown
+        let targetEnd = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 5, 23, 59, 59);
+
         const labelEl = document.getElementById('cd-label');
         const dEl = document.getElementById('cd-days');
         const hEl = document.getElementById('cd-hrs');
@@ -140,7 +130,7 @@ function startFreedomCountdown() {
             return;
         }
 
-        const diff = Math.max(0, Math.floor((endDate.getTime() - now.getTime()) / 1000));
+        const diff = Math.max(0, Math.floor((targetEnd.getTime() - now.getTime()) / 1000));
         if (diff <= 0) {
             labelEl.innerText = 'OFFER ENDED';
             dEl.innerText = '00';
@@ -155,7 +145,7 @@ function startFreedomCountdown() {
         const minutes = Math.floor((diff % (60 * 60)) / 60);
         const seconds = diff % 60;
 
-        labelEl.innerText = 'OFFER ENDS:';
+        labelEl.innerText = 'OFFER ENDS IN:';
         dEl.innerText = String(days).padStart(2, '0');
         hEl.innerText = String(hours).padStart(2, '0');
         mEl.innerText = String(minutes).padStart(2, '0');
@@ -166,9 +156,31 @@ function startFreedomCountdown() {
     setInterval(updateCD, 1000);
 }
 
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', startFreedomCountdown);
-} else {
-    startFreedomCountdown();
+function openVijayadasamiModal() {
+    const modal = document.getElementById('vijayadasamiModal');
+    if (modal) {
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+    }
 }
+
+function closeVijayadasamiModal() {
+    const modal = document.getElementById('vijayadasamiModal');
+    if (modal) {
+        modal.style.display = 'none';
+        document.body.style.overflow = '';
+    }
+}
+
+// Auto open Vijayadasami Offer Modal once after 2.5 seconds on first visit
+document.addEventListener('DOMContentLoaded', () => {
+    startVijayadasamiCountdown();
+    if (!sessionStorage.getItem('vijayadasami_modal_shown')) {
+        setTimeout(() => {
+            openVijayadasamiModal();
+            sessionStorage.setItem('vijayadasami_modal_shown', 'true');
+        }, 2500);
+    }
+});
+
 
