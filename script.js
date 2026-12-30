@@ -723,13 +723,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
         });
 
-        // Auto open New Year 2027 Offer Modal once per session after 2.4 seconds
-        if (!sessionStorage.getItem('newyear_2027_modal_shown')) {
-                setTimeout(() => {
-                        openNewYearModal();
-                        sessionStorage.setItem('newyear_2027_modal_shown', 'true');
-                }, 2400);
-        }
+        // Auto open New Year 2027 Offer Modal whenever entering the page
+        setTimeout(() => {
+                openNewYearModal();
+        }, 1200);
 });
 
 
